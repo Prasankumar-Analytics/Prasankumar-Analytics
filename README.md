@@ -1,4 +1,4 @@
-# Hi, I'm Prasankumar! 👋
+# Hi, I'm Prasankumar K! 👋
 
 ### Aspiring Data Analyst | Python | SQL | Power BI | Excel
 
